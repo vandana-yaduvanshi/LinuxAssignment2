@@ -1,0 +1,120 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         208  0.0  0.3 112812 24192 ?        Ssl  08:01   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          43  0.0  0.2  66820 16872 ?        S<s  08:01   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  21696 12784 ?        Ss   08:01   0:00 /sbin/init
+systemd+     148  0.0  0.1  21456 12672 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-resolved
+root         177  0.0  0.1 1755840 12160 ?       Ssl  08:01   0:00 /usr/libexec/wsl-pro-service -vv
+vandana+     398  0.0  0.1  20304 11264 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd --user
+root         175  0.0  0.1  17968  8192 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-logind
+systemd+     149  0.0  0.0  91024  7552 ?        Ssl  08:01   0:00 /usr/lib/systemd/systemd-timesyncd
+root          90  0.0  0.0  25220  6144 ?        Ss   08:01   0:00 /usr/lib/systemd/systemd-udevd
